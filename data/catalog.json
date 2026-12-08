@@ -1,0 +1,1052 @@
+{
+  "pathways": [
+    {
+      "slug": "science",
+      "title": "Science",
+      "subjects": "Physics, chemistry, mathematics or biology",
+      "description": "Explore science, engineering and health pathways.",
+      "icon": "flask",
+      "steps": [
+        "Class 11–12 science",
+        "Relevant entrance exam or degree admission",
+        "Degree or professional qualification"
+      ],
+      "eligibility": "Check subject, institution and current admission-cycle requirements.",
+      "source": "https://www.education.gov.in/"
+    },
+    {
+      "slug": "commerce",
+      "title": "Commerce",
+      "subjects": "Accounting, economics, business studies",
+      "description": "Explore finance, business and entrepreneurship.",
+      "icon": "chart",
+      "steps": [
+        "Class 11–12 commerce",
+        "Commerce degree or professional training",
+        "Internship or professional qualification"
+      ],
+      "eligibility": "Check subject, institution and current admission-cycle requirements.",
+      "source": "https://www.education.gov.in/"
+    },
+    {
+      "slug": "arts",
+      "title": "Arts & Humanities",
+      "subjects": "Languages, social sciences, psychology",
+      "description": "Explore design, law, education and public services.",
+      "icon": "palette",
+      "steps": [
+        "Class 11–12 humanities",
+        "Relevant degree or portfolio preparation",
+        "Specialization and practical experience"
+      ],
+      "eligibility": "Check subject, institution and current admission-cycle requirements.",
+      "source": "https://www.education.gov.in/"
+    },
+    {
+      "slug": "diploma",
+      "title": "Polytechnic Diploma",
+      "subjects": "Technical subjects and practical labs",
+      "description": "Develop hands-on technical skills after Class 10.",
+      "icon": "gear",
+      "steps": [
+        "Check state diploma eligibility",
+        "Complete an eligible diploma",
+        "Employment or eligible lateral entry"
+      ],
+      "eligibility": "Check subject, institution and current admission-cycle requirements.",
+      "source": "https://www.education.gov.in/"
+    },
+    {
+      "slug": "iti",
+      "title": "ITI & Vocational",
+      "subjects": "Trade-specific practical training",
+      "description": "Learn practical trades and vocational skills.",
+      "icon": "tools",
+      "steps": [
+        "Check trade-specific eligibility",
+        "Complete trade training",
+        "Apprenticeship or employment"
+      ],
+      "eligibility": "Check subject, institution and current admission-cycle requirements.",
+      "source": "https://www.education.gov.in/"
+    }
+  ],
+  "careers": [
+    {
+      "slug": "ai-data",
+      "title": "AI & Data Science",
+      "sector": "Technology",
+      "description": "Analyze data and build intelligent systems.",
+      "tags": [
+        "math",
+        "coding",
+        "research"
+      ],
+      "pathways": [
+        "science",
+        "diploma"
+      ],
+      "years": 5,
+      "environment": "office",
+      "entryLpa": [
+        5,
+        9
+      ],
+      "midLpa": [
+        10,
+        20
+      ],
+      "marketFactors": {
+        "demand": 88,
+        "growth": 85,
+        "pay": 80,
+        "breadth": 93,
+        "transferability": 90
+      },
+      "skills": [
+        "Python",
+        "Statistics",
+        "Machine learning"
+      ],
+      "challenge": "Requirements and opportunities vary by employer, region and qualification.",
+      "evidence": "Synthetic demonstration; not a salary survey or labour-market forecast.",
+      "source": "https://www.ncs.gov.in/"
+    },
+    {
+      "slug": "software",
+      "title": "Software Engineering",
+      "sector": "Technology",
+      "description": "Design and maintain software products.",
+      "tags": [
+        "coding",
+        "math",
+        "design"
+      ],
+      "pathways": [
+        "science",
+        "diploma"
+      ],
+      "years": 5,
+      "environment": "office",
+      "entryLpa": [
+        4,
+        8
+      ],
+      "midLpa": [
+        9,
+        18
+      ],
+      "marketFactors": {
+        "demand": 82,
+        "growth": 79,
+        "pay": 74,
+        "breadth": 87,
+        "transferability": 84
+      },
+      "skills": [
+        "Programming",
+        "Databases",
+        "Problem solving"
+      ],
+      "challenge": "Requirements and opportunities vary by employer, region and qualification.",
+      "evidence": "Synthetic demonstration; not a salary survey or labour-market forecast.",
+      "source": "https://www.ncs.gov.in/"
+    },
+    {
+      "slug": "cybersecurity",
+      "title": "Cybersecurity",
+      "sector": "Technology",
+      "description": "Protect information systems and improve digital safety.",
+      "tags": [
+        "coding",
+        "research",
+        "math"
+      ],
+      "pathways": [
+        "science",
+        "diploma"
+      ],
+      "years": 5,
+      "environment": "office",
+      "entryLpa": [
+        4,
+        8
+      ],
+      "midLpa": [
+        9,
+        17
+      ],
+      "marketFactors": {
+        "demand": 84,
+        "growth": 81,
+        "pay": 76,
+        "breadth": 89,
+        "transferability": 86
+      },
+      "skills": [
+        "Networking",
+        "Security principles",
+        "Risk analysis"
+      ],
+      "challenge": "Requirements and opportunities vary by employer, region and qualification.",
+      "evidence": "Synthetic demonstration; not a salary survey or labour-market forecast.",
+      "source": "https://www.ncs.gov.in/"
+    },
+    {
+      "slug": "healthcare",
+      "title": "Allied Healthcare",
+      "sector": "Healthcare",
+      "description": "Support patient care and clinical services.",
+      "tags": [
+        "biology",
+        "helping",
+        "research"
+      ],
+      "pathways": [
+        "science"
+      ],
+      "years": 5,
+      "environment": "people",
+      "entryLpa": [
+        3,
+        6
+      ],
+      "midLpa": [
+        6,
+        12
+      ],
+      "marketFactors": {
+        "demand": 78,
+        "growth": 75,
+        "pay": 70,
+        "breadth": 83,
+        "transferability": 80
+      },
+      "skills": [
+        "Biology",
+        "Communication",
+        "Clinical fundamentals"
+      ],
+      "challenge": "Requirements and opportunities vary by employer, region and qualification.",
+      "evidence": "Synthetic demonstration; not a salary survey or labour-market forecast.",
+      "source": "https://www.ncs.gov.in/"
+    },
+    {
+      "slug": "finance",
+      "title": "Finance & Accounting",
+      "sector": "Business",
+      "description": "Analyze financial records and business decisions.",
+      "tags": [
+        "business",
+        "math",
+        "research"
+      ],
+      "pathways": [
+        "commerce",
+        "science"
+      ],
+      "years": 5,
+      "environment": "office",
+      "entryLpa": [
+        3,
+        7
+      ],
+      "midLpa": [
+        8,
+        15
+      ],
+      "marketFactors": {
+        "demand": 75,
+        "growth": 72,
+        "pay": 67,
+        "breadth": 80,
+        "transferability": 77
+      },
+      "skills": [
+        "Accounting",
+        "Economics",
+        "Financial analysis"
+      ],
+      "challenge": "Requirements and opportunities vary by employer, region and qualification.",
+      "evidence": "Synthetic demonstration; not a salary survey or labour-market forecast.",
+      "source": "https://www.ncs.gov.in/"
+    },
+    {
+      "slug": "design",
+      "title": "UX & Product Design",
+      "sector": "Creative",
+      "description": "Design accessible and useful digital experiences.",
+      "tags": [
+        "design",
+        "helping",
+        "coding"
+      ],
+      "pathways": [
+        "arts",
+        "commerce",
+        "science",
+        "diploma"
+      ],
+      "years": 5,
+      "environment": "office",
+      "entryLpa": [
+        3,
+        7
+      ],
+      "midLpa": [
+        8,
+        15
+      ],
+      "marketFactors": {
+        "demand": 72,
+        "growth": 69,
+        "pay": 64,
+        "breadth": 77,
+        "transferability": 74
+      },
+      "skills": [
+        "Design research",
+        "Prototyping",
+        "Accessibility"
+      ],
+      "challenge": "Requirements and opportunities vary by employer, region and qualification.",
+      "evidence": "Synthetic demonstration; not a salary survey or labour-market forecast.",
+      "source": "https://www.ncs.gov.in/"
+    },
+    {
+      "slug": "renewable",
+      "title": "Renewable Energy",
+      "sector": "Engineering",
+      "description": "Work on sustainable energy systems and infrastructure.",
+      "tags": [
+        "math",
+        "hands-on",
+        "research"
+      ],
+      "pathways": [
+        "science",
+        "diploma",
+        "iti"
+      ],
+      "years": 5,
+      "environment": "field",
+      "entryLpa": [
+        3,
+        6
+      ],
+      "midLpa": [
+        7,
+        13
+      ],
+      "marketFactors": {
+        "demand": 80,
+        "growth": 77,
+        "pay": 72,
+        "breadth": 85,
+        "transferability": 82
+      },
+      "skills": [
+        "Electrical basics",
+        "Energy systems",
+        "Safety"
+      ],
+      "challenge": "Requirements and opportunities vary by employer, region and qualification.",
+      "evidence": "Synthetic demonstration; not a salary survey or labour-market forecast.",
+      "source": "https://www.ncs.gov.in/"
+    },
+    {
+      "slug": "law",
+      "title": "Law & Legal Services",
+      "sector": "Public services",
+      "description": "Research legal issues and support clients.",
+      "tags": [
+        "reading",
+        "helping",
+        "research"
+      ],
+      "pathways": [
+        "arts",
+        "commerce",
+        "science"
+      ],
+      "years": 7,
+      "environment": "people",
+      "entryLpa": [
+        3,
+        6
+      ],
+      "midLpa": [
+        7,
+        14
+      ],
+      "marketFactors": {
+        "demand": 65,
+        "growth": 62,
+        "pay": 57,
+        "breadth": 70,
+        "transferability": 67
+      },
+      "skills": [
+        "Legal research",
+        "Writing",
+        "Communication"
+      ],
+      "challenge": "Requirements and opportunities vary by employer, region and qualification.",
+      "evidence": "Synthetic demonstration; not a salary survey or labour-market forecast.",
+      "source": "https://www.ncs.gov.in/"
+    },
+    {
+      "slug": "education",
+      "title": "Education & Teaching",
+      "sector": "Public services",
+      "description": "Support learners and develop educational experiences.",
+      "tags": [
+        "helping",
+        "reading",
+        "design"
+      ],
+      "pathways": [
+        "arts",
+        "science",
+        "commerce"
+      ],
+      "years": 5,
+      "environment": "people",
+      "entryLpa": [
+        2,
+        5
+      ],
+      "midLpa": [
+        5,
+        10
+      ],
+      "marketFactors": {
+        "demand": 64,
+        "growth": 61,
+        "pay": 56,
+        "breadth": 69,
+        "transferability": 66
+      },
+      "skills": [
+        "Communication",
+        "Pedagogy",
+        "Planning"
+      ],
+      "challenge": "Requirements and opportunities vary by employer, region and qualification.",
+      "evidence": "Synthetic demonstration; not a salary survey or labour-market forecast.",
+      "source": "https://www.ncs.gov.in/"
+    },
+    {
+      "slug": "electronics",
+      "title": "Electronics Technician",
+      "sector": "Engineering",
+      "description": "Maintain and test electronic equipment.",
+      "tags": [
+        "hands-on",
+        "math",
+        "coding"
+      ],
+      "pathways": [
+        "diploma",
+        "iti",
+        "science"
+      ],
+      "years": 3,
+      "environment": "field",
+      "entryLpa": [
+        2,
+        4
+      ],
+      "midLpa": [
+        4,
+        8
+      ],
+      "marketFactors": {
+        "demand": 70,
+        "growth": 67,
+        "pay": 62,
+        "breadth": 75,
+        "transferability": 72
+      },
+      "skills": [
+        "Circuit basics",
+        "Troubleshooting",
+        "Technical documentation"
+      ],
+      "challenge": "Requirements and opportunities vary by employer, region and qualification.",
+      "evidence": "Synthetic demonstration; not a salary survey or labour-market forecast.",
+      "source": "https://www.ncs.gov.in/"
+    },
+    {
+      "slug": "logistics",
+      "title": "Logistics & Supply Chain",
+      "sector": "Business",
+      "description": "Coordinate the movement of goods and resources.",
+      "tags": [
+        "business",
+        "math",
+        "hands-on"
+      ],
+      "pathways": [
+        "commerce",
+        "arts",
+        "diploma"
+      ],
+      "years": 5,
+      "environment": "field",
+      "entryLpa": [
+        3,
+        6
+      ],
+      "midLpa": [
+        6,
+        12
+      ],
+      "marketFactors": {
+        "demand": 73,
+        "growth": 70,
+        "pay": 65,
+        "breadth": 78,
+        "transferability": 75
+      },
+      "skills": [
+        "Planning",
+        "Operations",
+        "Data analysis"
+      ],
+      "challenge": "Requirements and opportunities vary by employer, region and qualification.",
+      "evidence": "Synthetic demonstration; not a salary survey or labour-market forecast.",
+      "source": "https://www.ncs.gov.in/"
+    },
+    {
+      "slug": "hospitality",
+      "title": "Hospitality Management",
+      "sector": "Service",
+      "description": "Coordinate guest services and hospitality operations.",
+      "tags": [
+        "helping",
+        "business",
+        "hands-on"
+      ],
+      "pathways": [
+        "arts",
+        "commerce",
+        "science",
+        "iti"
+      ],
+      "years": 5,
+      "environment": "people",
+      "entryLpa": [
+        2,
+        4
+      ],
+      "midLpa": [
+        5,
+        9
+      ],
+      "marketFactors": {
+        "demand": 61,
+        "growth": 58,
+        "pay": 53,
+        "breadth": 66,
+        "transferability": 63
+      },
+      "skills": [
+        "Communication",
+        "Operations",
+        "Service management"
+      ],
+      "challenge": "Requirements and opportunities vary by employer, region and qualification.",
+      "evidence": "Synthetic demonstration; not a salary survey or labour-market forecast.",
+      "source": "https://www.ncs.gov.in/"
+    }
+  ],
+  "colleges": [
+    {
+      "slug": "aurora-junior",
+      "title": "Aurora Demo Junior College",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "stage": "junior",
+      "pathways": [
+        "science",
+        "commerce"
+      ],
+      "fee": 24000,
+      "facultyYears": 12,
+      "eventCount": 14,
+      "facilities": [
+        "Library",
+        "Science labs",
+        "Counselling"
+      ],
+      "placement": null,
+      "programs": [
+        {
+          "id": "aurora-junior-science",
+          "title": "Science",
+          "pathway": "science",
+          "stage": "junior",
+          "fee": 24000,
+          "years": 2,
+          "eligibility": "Class 10; check official requirements"
+        },
+        {
+          "id": "aurora-junior-commerce",
+          "title": "Commerce",
+          "pathway": "commerce",
+          "stage": "junior",
+          "fee": 24000,
+          "years": 2,
+          "eligibility": "Class 10; check official requirements"
+        }
+      ],
+      "events": [
+        {
+          "title": "Demo career discovery workshop",
+          "type": "Workshop"
+        },
+        {
+          "title": "Demo student innovation showcase",
+          "type": "Campus activity"
+        }
+      ],
+      "recognition": "Not verified — fictional campus",
+      "evidence": "Fictional institution and illustrative figures for UI testing only.",
+      "source": "https://www.education.gov.in/"
+    },
+    {
+      "slug": "riverbend-junior",
+      "title": "Riverbend Demo Junior College",
+      "city": "Pimpri-Chinchwad",
+      "state": "Maharashtra",
+      "stage": "junior",
+      "pathways": [
+        "arts",
+        "commerce"
+      ],
+      "fee": 18000,
+      "facultyYears": 10,
+      "eventCount": 10,
+      "facilities": [
+        "Library",
+        "Sports",
+        "Counselling"
+      ],
+      "placement": null,
+      "programs": [
+        {
+          "id": "riverbend-junior-arts",
+          "title": "Humanities",
+          "pathway": "arts",
+          "stage": "junior",
+          "fee": 18000,
+          "years": 2,
+          "eligibility": "Class 10; check official requirements"
+        },
+        {
+          "id": "riverbend-junior-commerce",
+          "title": "Commerce",
+          "pathway": "commerce",
+          "stage": "junior",
+          "fee": 18000,
+          "years": 2,
+          "eligibility": "Class 10; check official requirements"
+        }
+      ],
+      "events": [
+        {
+          "title": "Demo career discovery workshop",
+          "type": "Workshop"
+        },
+        {
+          "title": "Demo student innovation showcase",
+          "type": "Campus activity"
+        }
+      ],
+      "recognition": "Not verified — fictional campus",
+      "evidence": "Fictional institution and illustrative figures for UI testing only.",
+      "source": "https://www.education.gov.in/"
+    },
+    {
+      "slug": "cedar-junior",
+      "title": "Cedar Demo Junior College",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "stage": "junior",
+      "pathways": [
+        "science",
+        "arts"
+      ],
+      "fee": 32000,
+      "facultyYears": 15,
+      "eventCount": 18,
+      "facilities": [
+        "Labs",
+        "Sports",
+        "Library"
+      ],
+      "placement": null,
+      "programs": [
+        {
+          "id": "cedar-junior-science",
+          "title": "Science",
+          "pathway": "science",
+          "stage": "junior",
+          "fee": 32000,
+          "years": 2,
+          "eligibility": "Class 10; check official requirements"
+        },
+        {
+          "id": "cedar-junior-arts",
+          "title": "Humanities",
+          "pathway": "arts",
+          "stage": "junior",
+          "fee": 32000,
+          "years": 2,
+          "eligibility": "Class 10; check official requirements"
+        }
+      ],
+      "events": [
+        {
+          "title": "Demo career discovery workshop",
+          "type": "Workshop"
+        },
+        {
+          "title": "Demo student innovation showcase",
+          "type": "Campus activity"
+        }
+      ],
+      "recognition": "Not verified — fictional campus",
+      "evidence": "Fictional institution and illustrative figures for UI testing only.",
+      "source": "https://www.education.gov.in/"
+    },
+    {
+      "slug": "summit-polytechnic",
+      "title": "Summit Demo Polytechnic",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "stage": "diploma",
+      "pathways": [
+        "diploma"
+      ],
+      "fee": 48000,
+      "facultyYears": 11,
+      "eventCount": 16,
+      "facilities": [
+        "Workshops",
+        "Computer lab",
+        "Library"
+      ],
+      "placement": {
+        "medianLpa": 3.2,
+        "averageLpa": 3.5,
+        "rate": 68,
+        "cohort": "Fictional 2025 example",
+        "denominator": "Demo graduates"
+      },
+      "programs": [
+        {
+          "id": "summit-polytechnic-diploma",
+          "title": "Technical Diploma",
+          "pathway": "diploma",
+          "stage": "diploma",
+          "fee": 48000,
+          "years": 3,
+          "eligibility": "Class 10; check official requirements"
+        }
+      ],
+      "events": [
+        {
+          "title": "Demo career discovery workshop",
+          "type": "Workshop"
+        },
+        {
+          "title": "Demo student innovation showcase",
+          "type": "Campus activity"
+        }
+      ],
+      "recognition": "Not verified — fictional campus",
+      "evidence": "Fictional institution and illustrative figures for UI testing only.",
+      "source": "https://www.education.gov.in/"
+    },
+    {
+      "slug": "harbor-polytechnic",
+      "title": "Harbor Demo Polytechnic",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "stage": "diploma",
+      "pathways": [
+        "diploma"
+      ],
+      "fee": 62000,
+      "facultyYears": 14,
+      "eventCount": 20,
+      "facilities": [
+        "Workshops",
+        "Hostel",
+        "Library"
+      ],
+      "placement": {
+        "medianLpa": 3.5,
+        "averageLpa": 3.9,
+        "rate": 74,
+        "cohort": "Fictional 2025 example",
+        "denominator": "Demo graduates"
+      },
+      "programs": [
+        {
+          "id": "harbor-polytechnic-diploma",
+          "title": "Technical Diploma",
+          "pathway": "diploma",
+          "stage": "diploma",
+          "fee": 62000,
+          "years": 3,
+          "eligibility": "Class 10; check official requirements"
+        }
+      ],
+      "events": [
+        {
+          "title": "Demo career discovery workshop",
+          "type": "Workshop"
+        },
+        {
+          "title": "Demo student innovation showcase",
+          "type": "Campus activity"
+        }
+      ],
+      "recognition": "Not verified — fictional campus",
+      "evidence": "Fictional institution and illustrative figures for UI testing only.",
+      "source": "https://www.education.gov.in/"
+    },
+    {
+      "slug": "greenfield-iti",
+      "title": "Greenfield Demo ITI",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "stage": "iti",
+      "pathways": [
+        "iti"
+      ],
+      "fee": 16000,
+      "facultyYears": 9,
+      "eventCount": 8,
+      "facilities": [
+        "Trade workshops",
+        "Library"
+      ],
+      "placement": null,
+      "programs": [
+        {
+          "id": "greenfield-iti-iti",
+          "title": "Vocational Trade",
+          "pathway": "iti",
+          "stage": "iti",
+          "fee": 16000,
+          "years": 2,
+          "eligibility": "Class 10; check official requirements"
+        }
+      ],
+      "events": [
+        {
+          "title": "Demo career discovery workshop",
+          "type": "Workshop"
+        },
+        {
+          "title": "Demo student innovation showcase",
+          "type": "Campus activity"
+        }
+      ],
+      "recognition": "Not verified — fictional campus",
+      "evidence": "Fictional institution and illustrative figures for UI testing only.",
+      "source": "https://www.education.gov.in/"
+    },
+    {
+      "slug": "horizon-engineering",
+      "title": "Horizon Demo Institute of Technology",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "stage": "degree",
+      "pathways": [
+        "science",
+        "diploma"
+      ],
+      "fee": 125000,
+      "facultyYears": 13,
+      "eventCount": 24,
+      "facilities": [
+        "Labs",
+        "Hostel",
+        "Incubation centre"
+      ],
+      "placement": {
+        "medianLpa": 6,
+        "averageLpa": 7.2,
+        "rate": 78,
+        "cohort": "Fictional 2025 example",
+        "denominator": "Demo graduates"
+      },
+      "programs": [
+        {
+          "id": "horizon-engineering-science",
+          "title": "Engineering",
+          "pathway": "science",
+          "stage": "degree",
+          "fee": 125000,
+          "years": 4,
+          "eligibility": "Class 12 or applicable equivalent; check official requirements"
+        },
+        {
+          "id": "horizon-engineering-diploma",
+          "title": "Technical Diploma",
+          "pathway": "diploma",
+          "stage": "degree",
+          "fee": 125000,
+          "years": 4,
+          "eligibility": "Class 12 or applicable equivalent; check official requirements"
+        }
+      ],
+      "events": [
+        {
+          "title": "Demo career discovery workshop",
+          "type": "Workshop"
+        },
+        {
+          "title": "Demo student innovation showcase",
+          "type": "Campus activity"
+        }
+      ],
+      "recognition": "Not verified — fictional campus",
+      "evidence": "Fictional institution and illustrative figures for UI testing only.",
+      "source": "https://www.education.gov.in/"
+    },
+    {
+      "slug": "maple-business",
+      "title": "Maple Demo College of Business",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "stage": "degree",
+      "pathways": [
+        "commerce",
+        "arts"
+      ],
+      "fee": 78000,
+      "facultyYears": 16,
+      "eventCount": 21,
+      "facilities": [
+        "Library",
+        "Seminar hall",
+        "Career centre"
+      ],
+      "placement": {
+        "medianLpa": 4.2,
+        "averageLpa": 4.8,
+        "rate": 71,
+        "cohort": "Fictional 2025 example",
+        "denominator": "Demo graduates"
+      },
+      "programs": [
+        {
+          "id": "maple-business-commerce",
+          "title": "Business Studies",
+          "pathway": "commerce",
+          "stage": "degree",
+          "fee": 78000,
+          "years": 4,
+          "eligibility": "Class 12 or applicable equivalent; check official requirements"
+        },
+        {
+          "id": "maple-business-arts",
+          "title": "Design Studies",
+          "pathway": "arts",
+          "stage": "degree",
+          "fee": 78000,
+          "years": 4,
+          "eligibility": "Class 12 or applicable equivalent; check official requirements"
+        }
+      ],
+      "events": [
+        {
+          "title": "Demo career discovery workshop",
+          "type": "Workshop"
+        },
+        {
+          "title": "Demo student innovation showcase",
+          "type": "Campus activity"
+        }
+      ],
+      "recognition": "Not verified — fictional campus",
+      "evidence": "Fictional institution and illustrative figures for UI testing only.",
+      "source": "https://www.education.gov.in/"
+    },
+    {
+      "slug": "indigo-design",
+      "title": "Indigo Demo School of Design",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "stage": "degree",
+      "pathways": [
+        "arts",
+        "science",
+        "commerce"
+      ],
+      "fee": 145000,
+      "facultyYears": 12,
+      "eventCount": 22,
+      "facilities": [
+        "Studios",
+        "Library",
+        "Computer lab"
+      ],
+      "placement": {
+        "medianLpa": 4.8,
+        "averageLpa": 5.5,
+        "rate": 72,
+        "cohort": "Fictional 2025 example",
+        "denominator": "Demo graduates"
+      },
+      "programs": [
+        {
+          "id": "indigo-design-arts",
+          "title": "Design Studies",
+          "pathway": "arts",
+          "stage": "degree",
+          "fee": 145000,
+          "years": 4,
+          "eligibility": "Class 12 or applicable equivalent; check official requirements"
+        },
+        {
+          "id": "indigo-design-science",
+          "title": "Engineering",
+          "pathway": "science",
+          "stage": "degree",
+          "fee": 145000,
+          "years": 4,
+          "eligibility": "Class 12 or applicable equivalent; check official requirements"
+        },
+        {
+          "id": "indigo-design-commerce",
+          "title": "Business Studies",
+          "pathway": "commerce",
+          "stage": "degree",
+          "fee": 145000,
+          "years": 4,
+          "eligibility": "Class 12 or applicable equivalent; check official requirements"
+        }
+      ],
+      "events": [
+        {
+          "title": "Demo career discovery workshop",
+          "type": "Workshop"
+        },
+        {
+          "title": "Demo student innovation showcase",
+          "type": "Campus activity"
+        }
+      ],
+      "recognition": "Not verified — fictional campus",
+      "evidence": "Fictional institution and illustrative figures for UI testing only.",
+      "source": "https://www.education.gov.in/"
+    }
+  ]
+}
