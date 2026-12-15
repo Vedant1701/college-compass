@@ -1,3 +1,4 @@
+import {puneDirectory} from './pune.mjs';
 import {createServer} from 'node:http';
 import {readFile} from 'node:fs/promises';
 import {randomBytes,randomUUID,createHash,timingSafeEqual} from 'node:crypto';
@@ -22,11 +23,20 @@ export function createApp({db=openDb(),adminKey=process.env.DEMO_ADMIN_KEY||''}=
   function send(status,data){res.writeHead(status,{...headers,'Content-Type':'application/json; charset=utf-8'});res.end(JSON.stringify(data));}
   try{
    const url=new URL(req.url,'http://localhost');const p=url.pathname;const method=req.method;const q=url.searchParams;
-   if(!p.startsWith('/api/')){const files={'/':['frontend/index.html','text/html'],'/index.html':['frontend/index.html','text/html'],'/styles.css':['frontend/styles.css','text/css'],'/app.js':['frontend/app.js','text/javascript'],'/scoring.mjs':['shared/scoring.mjs','text/javascript'],'/favicon.svg':['frontend/favicon.svg','image/svg+xml']};const f=files[p];ensure(method==='GET'||method==='HEAD',405,'Method not allowed');ensure(f,404,'Not found');res.writeHead(200,{...headers,'Content-Type':f[1]+'; charset=utf-8'});return res.end(method==='HEAD'?undefined:await readFile(new URL(f[0],root)));}
+   if(!p.startsWith('/api/')){const files={'/':['frontend/index.html','text/html'],'/index.html':['frontend/index.html','text/html'],'/styles.css':['frontend/styles.css','text/css'],'/pune.js':['frontend/pune.js','text/javascript'],'/app.js':['frontend/app.js','text/javascript'],'/scoring.mjs':['shared/scoring.mjs','text/javascript'],'/favicon.svg':['frontend/favicon.svg','image/svg+xml']};const f=files[p];ensure(method==='GET'||method==='HEAD',405,'Method not allowed');ensure(f,404,'Not found');res.writeHead(200,{...headers,'Content-Type':f[1]+'; charset=utf-8'});return res.end(method==='HEAD'?undefined:await readFile(new URL(f[0],root)));}
    const segments=p.split('/').filter(Boolean);ensure(segments[1]==='v1',404,'API version not found');const [resource,id,sub]=segments.slice(2);ensure(segments.length<=5,404,'Not found');
    if(method!=='GET') {const ip=req.socket.remoteAddress;const now=Date.now();for(const [k,v] of limits)if(v.until<now)limits.delete(k);const v=limits.get(ip)||{count:0,until:now+60000};v.count++;limits.set(ip,v);ensure(v.count<=40,429,'Too many requests');if(req.headers.origin){ensure(req.headers.origin===`http://${req.headers.host}`||req.headers.origin===`https://${req.headers.host}`,403,'Origin mismatch');}}
+   if(method==='GET'&&resource==='pune'&&id&&!sub){
+    const result=puneDirectory(id,q);
+    ensure(result!==null,404,'Directory not found');
+    if(typeof result==='string'){
+     res.writeHead(200,{...headers,'Content-Type':'text/csv; charset=utf-8','Content-Disposition':`attachment; filename="pune-${id}.csv"`});
+     return res.end(result);
+    }
+    return send(200,result);
+   }
    if(method==='GET'&&resource==='health'&&!id)return send(200,{status:'ok',mode:'demo',moderationEnabled:enabled});
-   if(method==='GET'&&resource==='methodology'&&!id)return send(200,{version:'demo-1',marketWeights,collegeWeights,juniorWeights,minimumCoverage:70,notice:'All numeric catalog observations are synthetic. No real-world college rankings or career forecasts.'});
+   if(method==='GET'&&resource==='methodology'&&!id)return send(200,{version:'demo-1',marketWeights,collegeWeights,juniorWeights,minimumCoverage:70,notice:'Demo observations are synthetic. The separate Pune directory uses published records. No real-world college rankings or career forecasts.'});
    if(method==='GET'&&['pathways','careers','colleges'].includes(resource)){
     const transform=resource==='careers'?career:resource==='colleges'?college:x=>x;
     if(id){const x=get(db,resource,id);ensure(x,404,'Record not found');if(!sub)return send(200,transform(x));if(resource==='colleges'&&sub==='reviews')return send(200,publicReviews(db,id));if(resource==='colleges'&&sub==='programs')return send(200,x.programs);if(resource==='careers'&&sub==='market')return send(200,{entryLpa:x.entryLpa,midLpa:x.midLpa,market:career(x).market,evidence:x.evidence});throw new ApiError(404,'Not found');}
